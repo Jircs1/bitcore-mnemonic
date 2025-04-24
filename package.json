@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "bitcore-lib": "^0.16.0",
-    "unorm": "^1.4.1"
+    "unorm": "^1.6.0"
   },
   "peerDependencies": {
     "bitcore-lib": "^0.16.0"
